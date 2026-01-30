@@ -1,0 +1,33 @@
+# 1. Créer le fichier .gitignore (copiez tout le contenu ci-dessous)
+notepad .gitignore
+```
+
+Dans le fichier `.gitignore`, collez ceci :
+```
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Fichiers Excel générés
+*.xlsx
+*.xls
+resultat.xlsx
+test_application.xlsx
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environnements virtuels
+venv/
+ENV/
+env/
